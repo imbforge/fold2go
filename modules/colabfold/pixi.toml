@@ -4,7 +4,7 @@ version = "1.6.1"
 description = "Add a short description here"
 authors = ["Patrick Hüther <huether@imb-mainz.de>"]
 channels = ["conda-forge","bioconda"]
-platforms = [{ platform = "linux-64", cuda = "12.0" }]
+platforms = [{ subdir = "linux-64", cuda = "12.0" }]
 
 [dependencies]
 python = "3.13.*"
